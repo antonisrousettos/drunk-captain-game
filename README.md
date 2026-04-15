@@ -60,3 +60,8 @@ To run the game locally:
 
 ```bash
 python -m http.server 8000
+
+## 👨‍💻 Authors
+
+- Antonios Rousettos
+- Nikolaos Marios Fountas
