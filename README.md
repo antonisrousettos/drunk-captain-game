@@ -54,6 +54,13 @@ These effects dynamically alter the player's visual perception, increasing game 
 
 ---
 
+## 👨‍💻 Authors
+
+- Antonios Rousettos
+- Nikolaos Marios Fountas
+
+---
+
 ## 🚀 Installation & Execution
 
 To run the game locally:
@@ -61,7 +68,4 @@ To run the game locally:
 ```bash
 python -m http.server 8000
 
-## 👨‍💻 Authors
 
-- Antonios Rousettos
-- Nikolaos Marios Fountas
